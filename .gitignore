@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local-only files (not part of the site)
+.mcp.json
+icecube-logo/
+icecube_website_plan.pdf
+package-lock.json
